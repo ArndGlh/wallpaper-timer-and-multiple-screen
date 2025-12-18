@@ -2,13 +2,11 @@
 
 A lightweight, dependency-free Windows solution to automatically change wallpapers **per monitor**, **based on the current hour**, with **zero visible windows** and full Task Scheduler integration.
 
-This project is designed to be:
+## Contributing
 
-- robust
-- silent
-- portable
-- easy to back up
-- easy to understand and modify
+Contributions are welcome via pull requests.
+The project is maintained by the original author,
+who retains final decision on all changes.
 
 ---
 
